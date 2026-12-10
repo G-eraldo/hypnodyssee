@@ -15,7 +15,7 @@ useSeoMeta({ title: 'Mentions légales', description: 'Édition, réalisation et
     <h2>Conception et réalisation</h2>
     <p><a href="https://lafabriqueducode.fr" target="_blank" rel="noopener noreferrer">La Fabrique du Code</a> — Gérald
       François<br>
-      Entreprise individuelle · SIRET 994 074 458 00010<br>
+      Entreprise individuelle · SIRET 994 074 458 00013<br>
       11 rue de la Gare, 80360 Guillemont, France<br>
       <a href="mailto:lafabriqueducode@gmail.com">lafabriqueducode@gmail.com</a>
     </p>
