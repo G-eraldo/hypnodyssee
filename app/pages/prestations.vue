@@ -1,6 +1,6 @@
 <script setup>
 import { services, childcareRates } from '#shared/content';
-useSeoMeta({ title: 'Prestations et tarifs à Rivery, près d’Amiens', description: 'Bain bébé, allaitement, danse en portage, massage bébé et réseau de baby-sitting à Rivery et autour d’Amiens. Retrouvez les tarifs et les modalités.' })
+useSeoMeta({ title: 'Bain thérapeutique bébé et allaitement près d’Amiens', description: 'Bain bébé, allaitement, danse en portage, massage bébé et réseau de baby-sitting à Rivery et autour d’Amiens. Retrouvez les tarifs et les modalités.' })
 const identity = withSiteUrl('/').value + '#identity'
 const childcare = {
     id: 'relais',
