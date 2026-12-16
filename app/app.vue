@@ -6,6 +6,7 @@ const route = useRoute()
 watch(() => route.fullPath, () => { open.value = false })
 const shareImage = withSiteUrl('/images/hypnodyssee-partage.jpg')
 const shareImageAlt = 'Hypn’Odyssée Bien naître, accompagnement périnatal. La main d’un bébé serre un doigt adulte.'
+useHead({ titleTemplate: (title) => title ? `${title} | Hypn’Odyssée` : 'Hypn’Odyssée Bien naître' })
 useSeoMeta({
   ogImage: shareImage,
   ogImageWidth: 1200,
@@ -17,7 +18,8 @@ useSeoMeta({
   twitterImageAlt: shareImageAlt,
   ogLocale: 'fr_FR'
 })
-useSchemaOrg([defineOrganization({
+useSchemaOrg([defineLocalBusiness({
+  areaServed: ['Rivery', 'Amiens'],
   telephone: '+33634095103',
   email: 'helene.guignant@gmail.com',
   foundingDate: '2023',

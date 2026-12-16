@@ -12,7 +12,7 @@ export default defineNuxtConfig({
   ogImage: { enabled: false },
   schemaOrg: {
     identity: {
-      type: "Organization",
+      type: "LocalBusiness",
       name: "Hypn’Odyssée Bien naître",
       logo: "/images/sceau.webp",
       sameAs: ["https://www.instagram.com/hypnodyssee.biennaitre/"],
